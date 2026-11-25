@@ -1,19 +1,10 @@
-# Projetos Java - Programação Orientada a Objetos (POO)
+# Programação Orientada a Objetos em Java
 
-## 🎯 Objetivo
+Coleção de exercícios para praticar lógica e POO em Java. Use os exemplos para estudar classes, objetos, construtores, atributos e métodos.
 
-Esta pasta é dedicada ao armazenamento de projetos, exercícios e estudos desenvolvidos na linguagem **Java**, com foco principal na aplicação dos conceitos de **Programação Orientada a Objetos (POO)**.
+## Onde começar
 
-## 📚 Conceitos Abordados
+- [Atividade de modelagem de classes](AtividadeJAVA06-07-24-main/) — exemplos como pessoa, produto, cachorro e conta bancária.
+- [Lista de exercícios](Lista-de-exerc-cios---JAVA-main/) — atividades numeradas de lógica em Java.
 
-Os projetos aqui contidos exploram os pilares fundamentais da POO, incluindo:
-
-* **Classes e Objetos:** A estrutura básica da POO.
-* **Abstração:** Modelagem de entidades do mundo real.
-* **Encapsulamento:** Proteção e agrupamento de dados e comportamentos.
-* **Herança:** Reutilização de código e criação de hierarquias.
-* **Polimorfismo:** Capacidade de objetos assumirem múltiplas formas.
-
----
-
-*Este diretório serve como um registro prático do aprendizado e aplicação de POO em Java.*
+Abra a pasta do exercício escolhido com um JDK instalado. Para atividades que têm um método `main`, execute essa classe pela IDE ou pelo terminal.

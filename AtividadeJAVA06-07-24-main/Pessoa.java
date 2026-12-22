@@ -1,3 +1,5 @@
+import java.time.Year;
+
 public class Pessoa {
     private String nome;
     private char sexo;
@@ -20,8 +22,7 @@ public class Pessoa {
     }
 
     public int calcularIdade() {
-        int anoAtual = 2023; // assume current year is 2023
-        return anoAtual - anoNascimento;
+        return Year.now().getValue() - anoNascimento;
     }
 
     public static void main(String[] args) {

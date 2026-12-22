@@ -8,10 +8,18 @@ public class ContaBancaria {
     }
 
     public void depositar(double valor) {
+        if (!Double.isFinite(valor) || valor <= 0 || !Double.isFinite(this.saldo + valor)) {
+            System.out.println("Valor de depósito inválido!");
+            return;
+        }
         this.saldo += valor;
     }
 
     public void sacar(double valor) {
+        if (!Double.isFinite(valor) || valor <= 0) {
+            System.out.println("Valor de saque inválido!");
+            return;
+        }
         if (valor <= this.saldo) {
             this.saldo -= valor;
         } else {

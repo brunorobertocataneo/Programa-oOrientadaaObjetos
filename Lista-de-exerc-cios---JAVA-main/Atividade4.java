@@ -10,6 +10,12 @@ public class Atividade4 {
         System.out.print("Digite a quantidade comprada: ");
         int quantidade = sc.nextInt();
 
+        if (quantidade < 0) {
+            System.out.println("A quantidade comprada não pode ser negativa.");
+            sc.close();
+            return;
+        }
+
         double precoUnitario;
 
         if (codigoProduto >= 1 && codigoProduto <= 10) {

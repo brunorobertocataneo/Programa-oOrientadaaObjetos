@@ -4,13 +4,16 @@ public class CarroDeFormula1 {
     private int velocidadeMaxima;
   
     public CarroDeFormula1(String nomeDaEquipe, int velocidadeMaxima) {
+      if (velocidadeMaxima < 0) {
+        throw new IllegalArgumentException("A velocidade máxima não pode ser negativa.");
+      }
       this.nomeDaEquipe = nomeDaEquipe;
       this.velocidadeMaxima = velocidadeMaxima;
       this.velocidadeAtual = 0;
     }
   
     public void acelerar() {
-      if (velocidadeAtual + 5 <= velocidadeMaxima) {
+      if (velocidadeMaxima - velocidadeAtual >= 5) {
         velocidadeAtual += 5;
       } else {
         velocidadeAtual = velocidadeMaxima;

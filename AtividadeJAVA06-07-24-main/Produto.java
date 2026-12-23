@@ -4,6 +4,9 @@ public class Produto {
     private int quantidadeEmEstoque;
 
     public Produto(String nome, double valor, int quantidadeEmEstoque) {
+        if (quantidadeEmEstoque < 0) {
+            throw new IllegalArgumentException("A quantidade inicial do estoque não pode ser negativa.");
+        }
         this.nome = nome;
         this.valor = valor;
         this.quantidadeEmEstoque = quantidadeEmEstoque;
@@ -20,15 +23,16 @@ public class Produto {
     }
 
     public void alterarQuantidade(int quantidade) {
-        if (quantidade > 0) {
-            quantidadeEmEstoque += quantidade;
-        } else if (quantidade < 0) {
-            if (quantidadeEmEstoque + quantidade >= 0) {
-                quantidadeEmEstoque += quantidade;
-            } else {
-                System.out.println("Não é possível ter uma quantidade negativa em estoque.");
-            }
+        long novaQuantidade = (long) quantidadeEmEstoque + quantidade;
+        if (novaQuantidade < 0) {
+            System.out.println("Não é possível ter uma quantidade negativa em estoque.");
+            return;
         }
+        if (novaQuantidade > Integer.MAX_VALUE) {
+            System.out.println("A quantidade excede o limite do estoque.");
+            return;
+        }
+        quantidadeEmEstoque = (int) novaQuantidade;
     }
 
     public static void main(String[] args) {

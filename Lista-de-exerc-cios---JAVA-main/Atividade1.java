@@ -10,6 +10,13 @@ public class Atividade1 {
         System.out.print("Digite o valor da hora trabalhada: ");
         double horas_trabalhadas = scanner.nextDouble();
 
+        if (!Double.isFinite(horas) || !Double.isFinite(horas_trabalhadas)
+                || horas < 0 || horas_trabalhadas < 0) {
+            System.out.println("Informe horas e valor por hora não negativos e finitos.");
+            scanner.close();
+            return;
+        }
+
         System.out.println("Seu salário bruto equivale a: ");
         double bruto = (horas*horas_trabalhadas);
         System.out.println(bruto);

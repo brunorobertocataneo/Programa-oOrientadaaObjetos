@@ -17,6 +17,12 @@ public class Atividade5 {
                 pesos[i][j] = sc.nextDouble();
                 System.out.print("Altura: ");
                 alturas[i][j] = sc.nextDouble();
+                if (jogadores[i][j] <= 0 || !Double.isFinite(pesos[i][j]) || pesos[i][j] <= 0
+                        || !Double.isFinite(alturas[i][j]) || alturas[i][j] <= 0) {
+                    System.out.println("Informe idade, peso e altura positivos e finitos.");
+                    sc.close();
+                    return;
+                }
             }
         }
 
